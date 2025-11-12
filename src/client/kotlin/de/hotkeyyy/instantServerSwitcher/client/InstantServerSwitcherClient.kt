@@ -11,6 +11,7 @@ import net.minecraft.client.gui.screen.SplashOverlay
 import net.minecraft.client.network.ServerAddress
 import net.minecraft.client.option.KeyBinding
 import net.minecraft.client.util.InputUtil
+import net.minecraft.util.Identifier
 import org.lwjgl.glfw.GLFW
 import org.slf4j.LoggerFactory
 
@@ -24,7 +25,7 @@ class InstantServerSwitcherClient : ClientModInitializer {
                 "Switch Server",
                 InputUtil.Type.KEYSYM,
                 GLFW.GLFW_KEY_APOSTROPHE, // 'Ü' key
-                "Instant Server Switcher"
+                KeyBinding.Category.create(Identifier.of("instant-server-switcher", "Instant Server Switcher"))
             )
         )
 

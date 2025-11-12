@@ -24,6 +24,6 @@
     "fabricloader": ">=0.17.3",
     "fabric-language-kotlin": "*",
     "fabric": "*",
-    "minecraft": "1.21.8"
+    "minecraft": "1.21.10"
   }
 }
